@@ -12,5 +12,5 @@
 
 | Method  | Url |Description | Sample Valid Request Body | Sample Valid Response Body
 | ------------- | ------------- |------------- |------------- |------------- |
-| Get  | /api/v1/searchproduct/{product} |ค้นหา product จากชื่อ | NMD | {   "code":"00",   "message":"success",   "productLsit":[{"productnsme":"NMD",     "saleprice":"200",      "fullprice":"500",      "discount":"40%",      "score":"4",      "address":"นนทบุรี" }]}|
+| Get  | /api/v1/searchproduct/{product} |ค้นหา product จากชื่อ | NMD | {   "code":"00",   "message":"success",   "productLsit":[{"productid":"1","productnsme":"NMD",     "saleprice":"200",      "fullprice":"500",      "discount":"40%",      "score":"4",      "address":"นนทบุรี" }]}|
 | Content Cell  | Content Cell  |
