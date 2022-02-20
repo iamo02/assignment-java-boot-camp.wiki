@@ -13,13 +13,15 @@
 
 2 สร้าง API Shopping
 
-	2.1 API Search product
-	2.2 API Product detail
-	2.3 API Add to cart
-	2.4 API Shopping detail
-	2.5 API Get address
-	2.6 API Coupon
-	2.7 API Payment
+> 2.1 API Search product<br />
+> 2.2 API Product detail<br />
+> 2.3 API Add to cart<br />
+> 2.4 API Shopping detail<br />
+> 2.5 API Get address<br />
+> 2.6 API Coupon<br />
+> 2.7 API Payment<br />
+
+***
 
 | Method  | Url |Description | Sample Valid Request Body | Sample Valid Response Body
 | ------------- | ------------- |------------- |------------- |------------- |
