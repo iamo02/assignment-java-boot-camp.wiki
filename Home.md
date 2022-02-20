@@ -1,6 +1,6 @@
 1 สร้าง project ชื่อ ShoppingAPI
 
-2 สร้าง API Shopping
+2 สร้าง API Shopping (ลูกค้าสมัครสมาชิก และ login เรียบร้อยแล้ว)
 
 	2.1 API Search product
 	2.2 API Product detail
