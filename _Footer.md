@@ -4,7 +4,7 @@
 
 	2.1 API Search product
 	2.2 API Product detail
-	2.3 API Add Product
+	2.3 API Add to cart
 	2.4 API Shopping detail
 	2.5 API Get address
 	2.6 API Coupon
@@ -15,3 +15,4 @@
 | Get  | /api/v1/searchproduct/{product} |ค้นหา product จากชื่อ | NMD | {<br />	"code":"00",<br />   "message":"success",<br />   "productLsit":[<br />      {<br />         "productid":"1",<br />         "productnsme":"NMD",<br />         "saleprice":"200",<br />         "fullprice":"500",<br />         "discount":"40%",<br />         "score":"4",<br />         "picture":"C:\\Users\\iamoj\\OneDrive\\รูปภาพ\\ภาพหน้าจอ\\xxx.jpg",<br />         "address":"นนทบุรี"<br />      }<br />   ]<br />}|
 | Get | /api/v1/getProduct/{productId}  | Show product detail | 1 | {<br />   "code":"00",<br />   "message":"success",<br />   "productid":"1",<br />   "productnsme":"NMD",<br />   "saleprice":"200",<br />   "fullprice":"500",<br />   "discount":"40%",<br />   "promotionexpirationdate":"10/10/2021",<br />   "score":"4",<br />   "pictures":[<br />      "C:\\Users\\iamoj\\OneDrive\\รูปภาพ\\1.jpg",<br />      "C:\\Users\\iamoj\\OneDrive\\รูปภาพ\\2.jpg",<br />      "C:\\Users\\iamoj\\OneDrive\\รูปภาพ\\3.jpg",<br />      "C:\\Users\\iamoj\\OneDrive\\รูปภาพ\\4.jpg"<br />   ],<br /> "storeId":"20"  ,<br /> "storename":"adidas",<br />   "ProductDetails":"ของปลอม",<br />   "size":["7","8","9","10"],<br />   "address":"นนทบุรี"<br />}|
 | Post | /api/v1/addtocart | เพิ่มสินค้าในรถเข็น และลดสินค้าใน stock | {<br />   "productID":"1",<br />   "sku":"2",<br />   "username":"iamo",<br />   "totalPrice":"400",<br /> "storeId":"20"<br />  } | {<br />   "code":"00",<br />   "message":"success"<br />} |
+| Get | /api/v1/get/ ShoppingDetail/{username} | แสดงรายการสินค้าที่กำลังจะซื้อ(รายการในตะกร้าสินค้า) | iamo | {<br />   "code":"00",<br />   "message":"success",<br />   "totalPrice":"400",<br />   "productLsit":[<br />      {<br />         "productid":"1",<br />         "productnsme":"NMD",<br />         "saleprice":"200",<br />         "fullprice":"500",<br />         "discount":"40%",<br />         "ProductDetails":"ของปลอม",<br />         "size":"8",<br />         "storename":"adidas",<br />         "picture":"C:\\Users\\iamoj\\OneDrive\\รูปภาพ\\xxx.jpg",<br />      }<br />   ]<br />} |
